@@ -1,0 +1,182 @@
+[
+  {
+    "type": "intro",
+    "title": "Intro",
+    "text": "Welcome to Science Radar, your weekly digest of the most surprising, frontier-pushing, and cross-disciplinary discoveries from across all of science. This week we've found papers that challenge long-held assumptions, open doors to entirely new research directions, and connect ideas across fields in ways nobody expected. Let's dive in.\n",
+    "paper_id": null
+  },
+  {
+    "type": "section_header",
+    "title": "This Week's Highlights",
+    "text": "And now, a quick tour through this week's other noteworthy papers.",
+    "paper_id": null
+  },
+  {
+    "type": "roundup",
+    "title": "Analysis of RNA processing directly from spatial transcriptomics data reveals previously unknown regulation",
+    "text": "Analysis of RNA processing directly from spatial transcriptomics data reveals previously unknown regulation \u2014 eLife. Technical advances have led to an explosion in the amount of biological data available in recent years, especially in the field of RNA sequencing. Specifically, spatial transcriptomics (ST) datasets, which allow each RNA molecule to be mapped to the 2D location it originated from within a tissue, ha",
+    "paper_id": "https://elifesciences.org/articles/87211",
+    "journal": "eLife",
+    "score": 1.5,
+    "url": "https://elifesciences.org/articles/87211"
+  },
+  {
+    "type": "roundup",
+    "title": "Ankyrin repeat domain dynamics in the SKD3 disaggregase coordinate substrate engagement and refolding",
+    "text": "Ankyrin repeat domain dynamics in the SKD3 disaggregase coordinate substrate engagement and refolding \u2014 PLOS Biology. <p>by Seowhang Lee, Dongyoung Kim, Hyunwoo Kim, Hyun Kyu Song, Youngsoo Jun, Hyun-Woo Rhee, Eunhee Kim, Changwook Lee</p>\n\nThe mitochondrial AAA+\u2009ATPase SKD3 plays a crucial role in solubilizing protein aggregates and refolding client proteins in the intermembrane space. Previous cryo-electron micro",
+    "paper_id": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004126",
+    "journal": "PLOS Biology",
+    "score": 1.5,
+    "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004126"
+  },
+  {
+    "type": "roundup",
+    "title": "Evolutionary parallelism of clinal divergence between native and introduced ranges of plant species suggests a two-phased process of invasion and adaptation",
+    "text": "Evolutionary parallelism of clinal divergence between native and introduced ranges of plant species suggests a two-phased process of invasion and adaptation \u2014 PLOS Biology. <p>by Romane Normand, Alexis Heckley, Kathryn Hodgins, Samantha Grover, Tim Connallon, Akane Uesugi</p>\n\nInvasive species are valuable systems for evaluating evolutionary predictability, as populations in native and introduced ranges evolve separately, yet often encounter similar environmental chall",
+    "paper_id": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004130",
+    "journal": "PLOS Biology",
+    "score": 1.5,
+    "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004130"
+  },
+  {
+    "type": "roundup",
+    "title": "<i>In vitro</i> propagation of <i>Vanilla planifolia</i> and plant growth-promoting potential of vanilla-associated endophytic bacteria",
+    "text": "<i>In vitro</i> propagation of <i>Vanilla planifolia</i> and plant growth-promoting potential of vanilla-associated endophytic bacteria \u2014 PLOS ONE. <p>by Zuleiny Estefan\u00eda G\u00f3mez Ortiz, Cristina Calle Henao, Martha Viviana Torres Cely, Juan Carlos Bedoya P\u00e9rez</p>\n\n<i>Vanilla planifolia</i> is the main source of natural vanilla flavor worldwide; however, its cultivation faces challenges related to the limited availability of planting material an",
+    "paper_id": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364309",
+    "journal": "PLOS ONE",
+    "score": 1.5,
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364309"
+  },
+  {
+    "type": "roundup",
+    "title": "Distinct effects of shear flow and co-culture on blood-brain barrier function in a model of ischemic stroke",
+    "text": "Distinct effects of shear flow and co-culture on blood-brain barrier function in a model of ischemic stroke \u2014 PLOS ONE. <p>by Srishti Kala, Sarah C. Herbert, Jamie Helton, Andrew G. Strutz, Luke W. Markowski, Moriah E. Katt</p>\n\nIschemic stroke is a leading cause of mortality and long-term disability, yet therapeutic options remain limited. The blood-brain barrier (BBB) plays a critical and often underappreciated rol",
+    "paper_id": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364130",
+    "journal": "PLOS ONE",
+    "score": 1.5,
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364130"
+  },
+  {
+    "type": "roundup",
+    "title": "Cracked: researchers solve the paradox of eggshells\u2019 strength",
+    "text": "Cracked: researchers solve the paradox of eggshells\u2019 strength \u2014 Nature News. <p>Nature, Published online: 02 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03931-1\">doi:10.1038/d41586-026-03931-1</a></p>A new study helps explain why eggs can resist external damage while being weak enough for chicks to hatch \u2014 plus, how making cement in a microwave could s",
+    "paper_id": "https://www.nature.com/articles/d41586-026-03931-1",
+    "journal": "Nature News",
+    "score": 1.164,
+    "url": "https://www.nature.com/articles/d41586-026-03931-1"
+  },
+  {
+    "type": "roundup",
+    "title": "Cracked \u2014 researchers solve the paradox of egg shells",
+    "text": "Cracked \u2014 researchers solve the paradox of egg shells \u2014 Nature News. <p>Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03990-4\">doi:10.1038/d41586-026-03990-4</a></p>Strong but breakable bird eggs give up their secrets.",
+    "paper_id": "https://www.nature.com/articles/d41586-026-03990-4",
+    "journal": "Nature News",
+    "score": 1.099,
+    "url": "https://www.nature.com/articles/d41586-026-03990-4"
+  },
+  {
+    "type": "roundup",
+    "title": "Facilitators and barriers to mental health service use among older Arabs in Israel: Perspectives of primary health care professionals",
+    "text": "Facilitators and barriers to mental health service use among older Arabs in Israel: Perspectives of primary health care professionals \u2014 PLOS ONE. <p>by Hala Najar, Fareeda Abo-Rass, Michal Levinsky, Hanan AboJabel</p>\n\nOlder adults from ethnic minority groups are at increased risk for emotional distress, yet they are less likely to seek mental health services. Most existing studies of mental health service use in these populations have focuse",
+    "paper_id": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364184",
+    "journal": "PLOS ONE",
+    "score": 1.0,
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364184"
+  },
+  {
+    "type": "roundup",
+    "title": "Single-cell atlases of the midgut of four mosquito species reveal novel dengue virus pro-viral host factors in <i>Aedes aegypti</i>",
+    "text": "Single-cell atlases of the midgut of four mosquito species reveal novel dengue virus pro-viral host factors in <i>Aedes aegypti</i> \u2014 PLOS Biology. <p>by Shunlong Wang, Ying Huang, Xiaoyu Wang, Qun Wu, Wahid Zaman, Nanjie Ren, Fei Wang, Qian Han, Qiyong Liu, Xiaotian Tang, Yingjun Cui, Zhiming Yuan, Han Xia</p>\n\nMosquitoes are the most important disease vectors, yet single-cell RNA sequencing (scRNA-seq) studies on mosquitoes remain limited. He",
+    "paper_id": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004137",
+    "journal": "PLOS Biology",
+    "score": 1.0,
+    "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004137"
+  },
+  {
+    "type": "roundup",
+    "title": "<i>Aeromonas</i> adhesins facilitate kin and non-kin attachment to enable T6SS-mediated antagonism in liquid environments",
+    "text": "<i>Aeromonas</i> adhesins facilitate kin and non-kin attachment to enable T6SS-mediated antagonism in liquid environments \u2014 PLOS Biology. <p>by Chaya Mushka Fridman, Hadar Cohen, Kinga Keppel, Alejandro Tejada-Arranz, Marek Basler, Motti Gerlic, Dor Salomon</p>\n\nBacterial ability to deploy the type VI secretion system (T6SS) against rivals requires prolonged cell-cell interactions. Such interactions are facilitated on solid surfaces b",
+    "paper_id": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004140",
+    "journal": "PLOS Biology",
+    "score": 1.0,
+    "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004140"
+  },
+  {
+    "type": "roundup",
+    "title": "Ethnic inequalities in stroke: A 30-year incidence study of the South London Stroke Register",
+    "text": "Ethnic inequalities in stroke: A 30-year incidence study of the South London Stroke Register \u2014 PLOS Medicine. <p>by Camila Pantoja-Ruiz, Amal R. Khanolkar, Ismail Ismail, Aliya Almirova, Evelyn Lim, Marina Soley-Bori, Wasana Kalansooriya, Eva S. Emmett, Abdel Douiri, David Wyatt, Yanzhong Wang, Rachna Chowla, Ajay Bhalla, Anthony G. Rudd, C. D. A. Wolfe, Matthew D. L. O\u2019Connell, Iain J. Marshall</p>\nBackgro",
+    "paper_id": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004896",
+    "journal": "PLOS Medicine",
+    "score": 1.0,
+    "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004896"
+  },
+  {
+    "type": "roundup",
+    "title": "Determining the association between selected nurse outcomes and perceived quality of care and patient safety in South African hospitals: A cross-sectional survey study",
+    "text": "Determining the association between selected nurse outcomes and perceived quality of care and patient safety in South African hospitals: A cross-sectional survey study \u2014 PLOS ONE. <p>by Alwiena J. Blignaut, Siedine K. Coetzee, Erika Fourie</p>\nAim <p>To determine the relationship between nurse outcomes and perceptions of patient outcomes in private and public hospitals of South Africa.</p> Background/Introduction <p>Internationally, strategies for ensuring high-quality, safe",
+    "paper_id": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364343",
+    "journal": "PLOS ONE",
+    "score": 1.0,
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364343"
+  },
+  {
+    "type": "roundup",
+    "title": "A stress-responsive morphogenetic program coordinates uterine luminal remodeling during early pregnancy",
+    "text": "A stress-responsive morphogenetic program coordinates uterine luminal remodeling during early pregnancy \u2014 eLife. Successful embryo implantation requires coordinated interactions among the endometrial epithelium, stroma, and the embryo, yet the underlying mechanisms have not been fully understood. Using three-dimensional histological reconstruction combined with single-cell and spatial transcriptomics, we ident",
+    "paper_id": "https://elifesciences.org/articles/110844",
+    "journal": "eLife",
+    "score": 0.5,
+    "url": "https://elifesciences.org/articles/110844"
+  },
+  {
+    "type": "roundup",
+    "title": "Phylogenetic mosaic of an arms race with asymmetrical sexual conflict and its macroevolutionary consequences in a lineage of small water striders",
+    "text": "Phylogenetic mosaic of an arms race with asymmetrical sexual conflict and its macroevolutionary consequences in a lineage of small water striders \u2014 eLife. Sexual conflict has been hypothesized as a driver of speciation, though its effects are likely heterogeneous across phylogenies and between sexes. The Gerromorpha (semi-aquatic bugs), which inhabit water surfaces across diverse aquatic environments, have long served as a model for studying sexual co",
+    "paper_id": "https://elifesciences.org/articles/112129",
+    "journal": "eLife",
+    "score": 0.5,
+    "url": "https://elifesciences.org/articles/112129"
+  },
+  {
+    "type": "roundup",
+    "title": "Effects of knockdown of autophagy pathway genes on <i>Caenorhabditis elegans</i> longevity are highly condition-dependent",
+    "text": "Effects of knockdown of autophagy pathway genes on <i>Caenorhabditis elegans</i> longevity are highly condition-dependent \u2014 eLife. Autophagy is proposed to protect against aging by clearing damaged cellular constituents. In line with this, several life-extending interventions in model organisms show some degree of autophagy dependence. In <i>Caenorhabditis elegans</i>, inhibiting autophagy can shorten, lengthen, or have no effe",
+    "paper_id": "https://elifesciences.org/articles/110620",
+    "journal": "eLife",
+    "score": 0.5,
+    "url": "https://elifesciences.org/articles/110620"
+  },
+  {
+    "type": "roundup",
+    "title": "Intravitreal VEGF-inhibitor use and cardiorenal adverse events: An active-comparator, new-user cohort study",
+    "text": "Intravitreal VEGF-inhibitor use and cardiorenal adverse events: An active-comparator, new-user cohort study \u2014 PLOS Medicine. <p>by Ruth E. Costello, Jennifer S. Lees, John C. Buchan, Ninian N. Lang, James E. Neffendorf, Fred Martineau, Bang Zheng, Ian J. Douglas, Patrick B. Mark, Laurie A. Tomlinson</p>\nBackground <p>Intravitreal anti-VEGF injections are widely used for retinal diseases, but their potential systemic effec",
+    "paper_id": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005137",
+    "journal": "PLOS Medicine",
+    "score": 0.5,
+    "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005137"
+  },
+  {
+    "type": "roundup",
+    "title": "Association between hypertensive disorders of pregnancy and long-term cardiovascular risk by ethnic group: A cohort study using linked electronic health records in England",
+    "text": "Association between hypertensive disorders of pregnancy and long-term cardiovascular risk by ethnic group: A cohort study using linked electronic health records in England \u2014 PLOS Medicine. <p>by Fabiola Eto, Rebecca Lissmann, Julia Z\u00f6llner, Miriam Samuel, Oyinlola Oyebode, Rohini Mathur, Stamatina Iliodromiti, Jennifer E. Jardine</p>\nBackground <p>Hypertensive disorders of pregnancy are associated with increased cardiovascular risk, but whether this risk differs by ethnic group in a c",
+    "paper_id": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005298",
+    "journal": "PLOS Medicine",
+    "score": 0.5,
+    "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005298"
+  },
+  {
+    "type": "roundup",
+    "title": "Association between hospital provider type and patient outcomes after publicly funded elective primary total hip replacement: Population-based cohort study using linked data from the National Joint Registry and NHS Hospital Episode Statistics",
+    "text": "Association between hospital provider type and patient outcomes after publicly funded elective primary total hip replacement: Population-based cohort study using linked data from the National Joint Registry and NHS Hospital Episode Statistics \u2014 PLOS Medicine. <p>by Epaminondas Markos Valsamis, Andrew Judge, Michael R. Whitehouse, Victoria Naomi Gibbs, Antony Palmer, Jonathan L. Rees, Erik Lenguerrand, Jonathan T. Evans</p>\nBackground <p>Outsourcing elective joint replacement surgery to the private sector is a key component of the National Health Service\u2019",
+    "paper_id": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005293",
+    "journal": "PLOS Medicine",
+    "score": 0.5,
+    "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005293"
+  },
+  {
+    "type": "outro",
+    "title": "Outro",
+    "text": "That's Science Radar for this week. Every one of these papers is a reminder that the most interesting science often lives at the edges \u2014 where fields collide, where assumptions break, and where the next big question is just starting to take shape. Until next week, keep questioning everything.\n",
+    "paper_id": null
+  }
+]

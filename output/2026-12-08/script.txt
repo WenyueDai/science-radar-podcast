@@ -1,0 +1,126 @@
+
+============================================================
+[INTRO] Intro
+============================================================
+Welcome to Science Radar, your weekly digest of the most surprising, frontier-pushing, and cross-disciplinary discoveries from across all of science. This week we've found papers that challenge long-held assumptions, open doors to entirely new research directions, and connect ideas across fields in ways nobody expected. Let's dive in.
+
+
+============================================================
+[SECTION_HEADER] This Week's Highlights
+============================================================
+And now, a quick tour through this week's other noteworthy papers.
+
+============================================================
+[ROUNDUP] Analysis of RNA processing directly from spatial transcriptomics data reveals previously unknown regulation
+============================================================
+Analysis of RNA processing directly from spatial transcriptomics data reveals previously unknown regulation — eLife. Technical advances have led to an explosion in the amount of biological data available in recent years, especially in the field of RNA sequencing. Specifically, spatial transcriptomics (ST) datasets, which allow each RNA molecule to be mapped to the 2D location it originated from within a tissue, ha
+
+============================================================
+[ROUNDUP] Ankyrin repeat domain dynamics in the SKD3 disaggregase coordinate substrate engagement and refolding
+============================================================
+Ankyrin repeat domain dynamics in the SKD3 disaggregase coordinate substrate engagement and refolding — PLOS Biology. <p>by Seowhang Lee, Dongyoung Kim, Hyunwoo Kim, Hyun Kyu Song, Youngsoo Jun, Hyun-Woo Rhee, Eunhee Kim, Changwook Lee</p>
+
+The mitochondrial AAA+ ATPase SKD3 plays a crucial role in solubilizing protein aggregates and refolding client proteins in the intermembrane space. Previous cryo-electron micro
+
+============================================================
+[ROUNDUP] Evolutionary parallelism of clinal divergence between native and introduced ranges of plant species suggests a two-phased process of invasion and adaptation
+============================================================
+Evolutionary parallelism of clinal divergence between native and introduced ranges of plant species suggests a two-phased process of invasion and adaptation — PLOS Biology. <p>by Romane Normand, Alexis Heckley, Kathryn Hodgins, Samantha Grover, Tim Connallon, Akane Uesugi</p>
+
+Invasive species are valuable systems for evaluating evolutionary predictability, as populations in native and introduced ranges evolve separately, yet often encounter similar environmental chall
+
+============================================================
+[ROUNDUP] <i>In vitro</i> propagation of <i>Vanilla planifolia</i> and plant growth-promoting potential of vanilla-associated endophytic bacteria
+============================================================
+<i>In vitro</i> propagation of <i>Vanilla planifolia</i> and plant growth-promoting potential of vanilla-associated endophytic bacteria — PLOS ONE. <p>by Zuleiny Estefanía Gómez Ortiz, Cristina Calle Henao, Martha Viviana Torres Cely, Juan Carlos Bedoya Pérez</p>
+
+<i>Vanilla planifolia</i> is the main source of natural vanilla flavor worldwide; however, its cultivation faces challenges related to the limited availability of planting material an
+
+============================================================
+[ROUNDUP] Distinct effects of shear flow and co-culture on blood-brain barrier function in a model of ischemic stroke
+============================================================
+Distinct effects of shear flow and co-culture on blood-brain barrier function in a model of ischemic stroke — PLOS ONE. <p>by Srishti Kala, Sarah C. Herbert, Jamie Helton, Andrew G. Strutz, Luke W. Markowski, Moriah E. Katt</p>
+
+Ischemic stroke is a leading cause of mortality and long-term disability, yet therapeutic options remain limited. The blood-brain barrier (BBB) plays a critical and often underappreciated rol
+
+============================================================
+[ROUNDUP] Cracked: researchers solve the paradox of eggshells’ strength
+============================================================
+Cracked: researchers solve the paradox of eggshells’ strength — Nature News. <p>Nature, Published online: 02 December 2026; <a href="https://www.nature.com/articles/d41586-026-03931-1">doi:10.1038/d41586-026-03931-1</a></p>A new study helps explain why eggs can resist external damage while being weak enough for chicks to hatch — plus, how making cement in a microwave could s
+
+============================================================
+[ROUNDUP] Cracked — researchers solve the paradox of egg shells
+============================================================
+Cracked — researchers solve the paradox of egg shells — Nature News. <p>Nature, Published online: 07 December 2026; <a href="https://www.nature.com/articles/d41586-026-03990-4">doi:10.1038/d41586-026-03990-4</a></p>Strong but breakable bird eggs give up their secrets.
+
+============================================================
+[ROUNDUP] Facilitators and barriers to mental health service use among older Arabs in Israel: Perspectives of primary health care professionals
+============================================================
+Facilitators and barriers to mental health service use among older Arabs in Israel: Perspectives of primary health care professionals — PLOS ONE. <p>by Hala Najar, Fareeda Abo-Rass, Michal Levinsky, Hanan AboJabel</p>
+
+Older adults from ethnic minority groups are at increased risk for emotional distress, yet they are less likely to seek mental health services. Most existing studies of mental health service use in these populations have focuse
+
+============================================================
+[ROUNDUP] Single-cell atlases of the midgut of four mosquito species reveal novel dengue virus pro-viral host factors in <i>Aedes aegypti</i>
+============================================================
+Single-cell atlases of the midgut of four mosquito species reveal novel dengue virus pro-viral host factors in <i>Aedes aegypti</i> — PLOS Biology. <p>by Shunlong Wang, Ying Huang, Xiaoyu Wang, Qun Wu, Wahid Zaman, Nanjie Ren, Fei Wang, Qian Han, Qiyong Liu, Xiaotian Tang, Yingjun Cui, Zhiming Yuan, Han Xia</p>
+
+Mosquitoes are the most important disease vectors, yet single-cell RNA sequencing (scRNA-seq) studies on mosquitoes remain limited. He
+
+============================================================
+[ROUNDUP] <i>Aeromonas</i> adhesins facilitate kin and non-kin attachment to enable T6SS-mediated antagonism in liquid environments
+============================================================
+<i>Aeromonas</i> adhesins facilitate kin and non-kin attachment to enable T6SS-mediated antagonism in liquid environments — PLOS Biology. <p>by Chaya Mushka Fridman, Hadar Cohen, Kinga Keppel, Alejandro Tejada-Arranz, Marek Basler, Motti Gerlic, Dor Salomon</p>
+
+Bacterial ability to deploy the type VI secretion system (T6SS) against rivals requires prolonged cell-cell interactions. Such interactions are facilitated on solid surfaces b
+
+============================================================
+[ROUNDUP] Ethnic inequalities in stroke: A 30-year incidence study of the South London Stroke Register
+============================================================
+Ethnic inequalities in stroke: A 30-year incidence study of the South London Stroke Register — PLOS Medicine. <p>by Camila Pantoja-Ruiz, Amal R. Khanolkar, Ismail Ismail, Aliya Almirova, Evelyn Lim, Marina Soley-Bori, Wasana Kalansooriya, Eva S. Emmett, Abdel Douiri, David Wyatt, Yanzhong Wang, Rachna Chowla, Ajay Bhalla, Anthony G. Rudd, C. D. A. Wolfe, Matthew D. L. O’Connell, Iain J. Marshall</p>
+Backgro
+
+============================================================
+[ROUNDUP] Determining the association between selected nurse outcomes and perceived quality of care and patient safety in South African hospitals: A cross-sectional survey study
+============================================================
+Determining the association between selected nurse outcomes and perceived quality of care and patient safety in South African hospitals: A cross-sectional survey study — PLOS ONE. <p>by Alwiena J. Blignaut, Siedine K. Coetzee, Erika Fourie</p>
+Aim <p>To determine the relationship between nurse outcomes and perceptions of patient outcomes in private and public hospitals of South Africa.</p> Background/Introduction <p>Internationally, strategies for ensuring high-quality, safe
+
+============================================================
+[ROUNDUP] A stress-responsive morphogenetic program coordinates uterine luminal remodeling during early pregnancy
+============================================================
+A stress-responsive morphogenetic program coordinates uterine luminal remodeling during early pregnancy — eLife. Successful embryo implantation requires coordinated interactions among the endometrial epithelium, stroma, and the embryo, yet the underlying mechanisms have not been fully understood. Using three-dimensional histological reconstruction combined with single-cell and spatial transcriptomics, we ident
+
+============================================================
+[ROUNDUP] Phylogenetic mosaic of an arms race with asymmetrical sexual conflict and its macroevolutionary consequences in a lineage of small water striders
+============================================================
+Phylogenetic mosaic of an arms race with asymmetrical sexual conflict and its macroevolutionary consequences in a lineage of small water striders — eLife. Sexual conflict has been hypothesized as a driver of speciation, though its effects are likely heterogeneous across phylogenies and between sexes. The Gerromorpha (semi-aquatic bugs), which inhabit water surfaces across diverse aquatic environments, have long served as a model for studying sexual co
+
+============================================================
+[ROUNDUP] Effects of knockdown of autophagy pathway genes on <i>Caenorhabditis elegans</i> longevity are highly condition-dependent
+============================================================
+Effects of knockdown of autophagy pathway genes on <i>Caenorhabditis elegans</i> longevity are highly condition-dependent — eLife. Autophagy is proposed to protect against aging by clearing damaged cellular constituents. In line with this, several life-extending interventions in model organisms show some degree of autophagy dependence. In <i>Caenorhabditis elegans</i>, inhibiting autophagy can shorten, lengthen, or have no effe
+
+============================================================
+[ROUNDUP] Intravitreal VEGF-inhibitor use and cardiorenal adverse events: An active-comparator, new-user cohort study
+============================================================
+Intravitreal VEGF-inhibitor use and cardiorenal adverse events: An active-comparator, new-user cohort study — PLOS Medicine. <p>by Ruth E. Costello, Jennifer S. Lees, John C. Buchan, Ninian N. Lang, James E. Neffendorf, Fred Martineau, Bang Zheng, Ian J. Douglas, Patrick B. Mark, Laurie A. Tomlinson</p>
+Background <p>Intravitreal anti-VEGF injections are widely used for retinal diseases, but their potential systemic effec
+
+============================================================
+[ROUNDUP] Association between hypertensive disorders of pregnancy and long-term cardiovascular risk by ethnic group: A cohort study using linked electronic health records in England
+============================================================
+Association between hypertensive disorders of pregnancy and long-term cardiovascular risk by ethnic group: A cohort study using linked electronic health records in England — PLOS Medicine. <p>by Fabiola Eto, Rebecca Lissmann, Julia Zöllner, Miriam Samuel, Oyinlola Oyebode, Rohini Mathur, Stamatina Iliodromiti, Jennifer E. Jardine</p>
+Background <p>Hypertensive disorders of pregnancy are associated with increased cardiovascular risk, but whether this risk differs by ethnic group in a c
+
+============================================================
+[ROUNDUP] Association between hospital provider type and patient outcomes after publicly funded elective primary total hip replacement: Population-based cohort study using linked data from the National Joint Registry and NHS Hospital Episode Statistics
+============================================================
+Association between hospital provider type and patient outcomes after publicly funded elective primary total hip replacement: Population-based cohort study using linked data from the National Joint Registry and NHS Hospital Episode Statistics — PLOS Medicine. <p>by Epaminondas Markos Valsamis, Andrew Judge, Michael R. Whitehouse, Victoria Naomi Gibbs, Antony Palmer, Jonathan L. Rees, Erik Lenguerrand, Jonathan T. Evans</p>
+Background <p>Outsourcing elective joint replacement surgery to the private sector is a key component of the National Health Service’
+
+============================================================
+[OUTRO] Outro
+============================================================
+That's Science Radar for this week. Every one of these papers is a reminder that the most interesting science often lives at the edges — where fields collide, where assumptions break, and where the next big question is just starting to take shape. Until next week, keep questioning everything.
+

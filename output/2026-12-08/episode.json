@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-08",
+  "mp3": "output/2026-12-08/podcast_2026-12-08.mp3",
+  "paper_count": 18,
+  "segments": [
+    {
+      "index": 0,
+      "type": "intro",
+      "title": "Intro",
+      "journal": "",
+      "url": "",
+      "score": 0,
+      "timestamp_sec": 0.0
+    },
+    {
+      "index": 1,
+      "type": "section_header",
+      "title": "This Week's Highlights",
+      "journal": "",
+      "url": "",
+      "score": 0,
+      "timestamp_sec": 27.768
+    },
+    {
+      "index": 2,
+      "type": "roundup",
+      "title": "Analysis of RNA processing directly from spatial transcriptomics data reveals previously unknown regulation",
+      "journal": "eLife",
+      "url": "https://elifesciences.org/articles/87211",
+      "score": 1.5,
+      "timestamp_sec": 35.448
+    },
+    {
+      "index": 3,
+      "type": "roundup",
+      "title": "Ankyrin repeat domain dynamics in the SKD3 disaggregase coordinate substrate engagement and refolding",
+      "journal": "PLOS Biology",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004126",
+      "score": 1.5,
+      "timestamp_sec": 73.56
+    },
+    {
+      "index": 4,
+      "type": "roundup",
+      "title": "Evolutionary parallelism of clinal divergence between native and introduced ranges of plant species suggests a two-phased process of invasion and adaptation",
+      "journal": "PLOS Biology",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004130",
+      "score": 1.5,
+      "timestamp_sec": 116.376
+    },
+    {
+      "index": 5,
+      "type": "roundup",
+      "title": "<i>In vitro</i> propagation of <i>Vanilla planifolia</i> and plant growth-promoting potential of vanilla-associated endophytic bacteria",
+      "journal": "PLOS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364309",
+      "score": 1.5,
+      "timestamp_sec": 159.72
+    },
+    {
+      "index": 6,
+      "type": "roundup",
+      "title": "Distinct effects of shear flow and co-culture on blood-brain barrier function in a model of ischemic stroke",
+      "journal": "PLOS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364130",
+      "score": 1.5,
+      "timestamp_sec": 207.576
+    },
+    {
+      "index": 7,
+      "type": "roundup",
+      "title": "Cracked: researchers solve the paradox of eggshells\u2019 strength",
+      "journal": "Nature News",
+      "url": "https://www.nature.com/articles/d41586-026-03931-1",
+      "score": 1.164,
+      "timestamp_sec": 249.0
+    },
+    {
+      "index": 8,
+      "type": "roundup",
+      "title": "Cracked \u2014 researchers solve the paradox of egg shells",
+      "journal": "Nature News",
+      "url": "https://www.nature.com/articles/d41586-026-03990-4",
+      "score": 1.099,
+      "timestamp_sec": 278.976
+    },
+    {
+      "index": 9,
+      "type": "roundup",
+      "title": "Facilitators and barriers to mental health service use among older Arabs in Israel: Perspectives of primary health care professionals",
+      "journal": "PLOS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364184",
+      "score": 1.0,
+      "timestamp_sec": 300.55199999999996
+    },
+    {
+      "index": 10,
+      "type": "roundup",
+      "title": "Single-cell atlases of the midgut of four mosquito species reveal novel dengue virus pro-viral host factors in <i>Aedes aegypti</i>",
+      "journal": "PLOS Biology",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004137",
+      "score": 1.0,
+      "timestamp_sec": 340.89599999999996
+    },
+    {
+      "index": 11,
+      "type": "roundup",
+      "title": "<i>Aeromonas</i> adhesins facilitate kin and non-kin attachment to enable T6SS-mediated antagonism in liquid environments",
+      "journal": "PLOS Biology",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004140",
+      "score": 1.0,
+      "timestamp_sec": 390.69599999999997
+    },
+    {
+      "index": 12,
+      "type": "roundup",
+      "title": "Ethnic inequalities in stroke: A 30-year incidence study of the South London Stroke Register",
+      "journal": "PLOS Medicine",
+      "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004896",
+      "score": 1.0,
+      "timestamp_sec": 437.448
+    },
+    {
+      "index": 13,
+      "type": "roundup",
+      "title": "Determining the association between selected nurse outcomes and perceived quality of care and patient safety in South African hospitals: A cross-sectional survey study",
+      "journal": "PLOS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364343",
+      "score": 1.0,
+      "timestamp_sec": 484.94399999999996
+    },
+    {
+      "index": 14,
+      "type": "roundup",
+      "title": "A stress-responsive morphogenetic program coordinates uterine luminal remodeling during early pregnancy",
+      "journal": "eLife",
+      "url": "https://elifesciences.org/articles/110844",
+      "score": 0.5,
+      "timestamp_sec": 532.0319999999999
+    },
+    {
+      "index": 15,
+      "type": "roundup",
+      "title": "Phylogenetic mosaic of an arms race with asymmetrical sexual conflict and its macroevolutionary consequences in a lineage of small water striders",
+      "journal": "eLife",
+      "url": "https://elifesciences.org/articles/112129",
+      "score": 0.5,
+      "timestamp_sec": 566.3519999999999
+    },
+    {
+      "index": 16,
+      "type": "roundup",
+      "title": "Effects of knockdown of autophagy pathway genes on <i>Caenorhabditis elegans</i> longevity are highly condition-dependent",
+      "journal": "eLife",
+      "url": "https://elifesciences.org/articles/110620",
+      "score": 0.5,
+      "timestamp_sec": 604.2959999999998
+    },
+    {
+      "index": 17,
+      "type": "roundup",
+      "title": "Intravitreal VEGF-inhibitor use and cardiorenal adverse events: An active-comparator, new-user cohort study",
+      "journal": "PLOS Medicine",
+      "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005137",
+      "score": 0.5,
+      "timestamp_sec": 645.6959999999998
+    },
+    {
+      "index": 18,
+      "type": "roundup",
+      "title": "Association between hypertensive disorders of pregnancy and long-term cardiovascular risk by ethnic group: A cohort study using linked electronic health records in England",
+      "journal": "PLOS Medicine",
+      "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005298",
+      "score": 0.5,
+      "timestamp_sec": 692.7359999999998
+    },
+    {
+      "index": 19,
+      "type": "roundup",
+      "title": "Association between hospital provider type and patient outcomes after publicly funded elective primary total hip replacement: Population-based cohort study using linked data from the National Joint Registry and NHS Hospital Episode Statistics",
+      "journal": "PLOS Medicine",
+      "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005293",
+      "score": 0.5,
+      "timestamp_sec": 739.3679999999997
+    },
+    {
+      "index": 20,
+      "type": "outro",
+      "title": "Outro",
+      "journal": "",
+      "url": "",
+      "score": 0,
+      "timestamp_sec": 791.8799999999997
+    }
+  ]
+}
