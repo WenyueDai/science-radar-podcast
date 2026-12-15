@@ -1,0 +1,182 @@
+[
+  {
+    "type": "intro",
+    "title": "Intro",
+    "text": "Welcome to Science Radar, your weekly digest of the most surprising, frontier-pushing, and cross-disciplinary discoveries from across all of science. This week we've found papers that challenge long-held assumptions, open doors to entirely new research directions, and connect ideas across fields in ways nobody expected. Let's dive in.\n",
+    "paper_id": null
+  },
+  {
+    "type": "section_header",
+    "title": "This Week's Highlights",
+    "text": "And now, a quick tour through this week's other noteworthy papers.",
+    "paper_id": null
+  },
+  {
+    "type": "roundup",
+    "title": "Cold sensing beyond the mouse",
+    "text": "Cold sensing beyond the mouse \u2014 PLOS Biology. <p>by Bo Duan</p>\n\nCold sensing in mammals has been defined largely from studies in mice. A new PLOS Biology study reveals an unusual cold-sensing system in naked mole-rats, highlighting unexpected diversity in how mammals detect environmental temperature.\n\nCold sensing is vital for naked mole rats,",
+    "paper_id": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004102",
+    "journal": "PLOS Biology",
+    "score": 1.794,
+    "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004102"
+  },
+  {
+    "type": "roundup",
+    "title": "SIRT6 Serine 10 phosphorylation regulates the balance of DNA repair and LINE1 suppression to shape lifespan in mice",
+    "text": "SIRT6 Serine 10 phosphorylation regulates the balance of DNA repair and LINE1 suppression to shape lifespan in mice \u2014 PLOS Biology. <p>by Zhihui Zhang, Matthew Simon, Yuan Liang, Alexander Tyshkovskiy, Mila Kaplan, Denis Firsanov, Victoria Paige, Seyed Ali Biashad, Vadim N. Gladyshev, Andrei Seluanov, Vera Gorbunova</p>\n\nSirtuin 6 (SIRT6) is an important regulator of DNA repair, metabolism, LINE1 silencing and longevity. The rel",
+    "paper_id": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003812",
+    "journal": "PLOS Biology",
+    "score": 1.5,
+    "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003812"
+  },
+  {
+    "type": "roundup",
+    "title": "Between public promise and private cost: Chronic illness and India\u2019s missing middle",
+    "text": "Between public promise and private cost: Chronic illness and India\u2019s missing middle \u2014 PLOS ONE. <p>by Neha Parikh</p>\n\nThis study focuses on a policy blind spot in India\u2019s journey towards Universal Health Coverage (UHC). Individuals in India\u2019s \u2018missing middle\u2019, those ineligible for publicly funded insurance and lacking private coverage, face persistent challenges in accessing healthcare, parti",
+    "paper_id": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364464",
+    "journal": "PLOS ONE",
+    "score": 1.5,
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364464"
+  },
+  {
+    "type": "roundup",
+    "title": "An itch receptor drives melanoma",
+    "text": "An itch receptor drives melanoma \u2014 eLife. Mas-related GPCR X4 (MRGPRX4) is a sensory neuron-restricted receptor for cholestatic itch. Here, we identify MRGPRX4 as an unexpected melanoma driver. MRGPRX4 is upregulated in melanoma and is confined to invasive, neural-crest-like, and pre-epithelial-mesenchymal transition (EMT) states associated",
+    "paper_id": "https://elifesciences.org/articles/112036",
+    "journal": "eLife",
+    "score": 1.0,
+    "url": "https://elifesciences.org/articles/112036"
+  },
+  {
+    "type": "roundup",
+    "title": "Metadata matters: Biodiversity data practices and perceptions of the Darwin Core standard",
+    "text": "Metadata matters: Biodiversity data practices and perceptions of the Darwin Core standard \u2014 PLOS ONE. <p>by Emily Braker, Talia S. Karim, Bradley Wade Bishop, Kristen Lewers</p>\n\nPhysical collections of natural history specimens provide primary data for scientific discovery, advance knowledge, influence policy decisions, and serve as educational resources. Aggregating biocollections data involves se",
+    "paper_id": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364562",
+    "journal": "PLOS ONE",
+    "score": 1.0,
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364562"
+  },
+  {
+    "type": "roundup",
+    "title": "White matter myelin shapes macroscale functional connectivity along the sensory\u2013association axis",
+    "text": "White matter myelin shapes macroscale functional connectivity along the sensory\u2013association axis \u2014 PLOS Biology. <p>by Mark C. Nelson, Wen Da Lu, Ilana R. Leppert, Golia Shafiei, Heather A. Hansen, Christopher D. Rowley, Bratislav Misic, Christine L. Tardif</p>\n\nWhite matter connectivity constrains large-scale brain communication, yet most network models overlook biologically meaningful differences between con",
+    "paper_id": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004157",
+    "journal": "PLOS Biology",
+    "score": 1.0,
+    "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004157"
+  },
+  {
+    "type": "roundup",
+    "title": "Safety prioritization shapes locomotor adaptation and performance",
+    "text": "Safety prioritization shapes locomotor adaptation and performance \u2014 PLOS Biology. <p>by Inseung Kang, Kanishka Mitra, Nidhi Seethapathi</p>\n\nHuman locomotion requires balancing multiple biological objectives, such as metabolic energy efficiency, safety, and symmetry. While models based on energy minimization successfully predict how humans walk in familiar settings, they fail to",
+    "paper_id": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003708",
+    "journal": "PLOS Biology",
+    "score": 1.0,
+    "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003708"
+  },
+  {
+    "type": "roundup",
+    "title": "Follow-up of human papillomavirus/cytology co-testing in cervical screening and non-screening settings: A population-based cohort study in Sweden",
+    "text": "Follow-up of human papillomavirus/cytology co-testing in cervical screening and non-screening settings: A population-based cohort study in Sweden \u2014 PLOS Medicine. <p>by Qingyun Yao, Karin Sundstr\u00f6m, Joakim Dillner</p>\nBackground <p>HPV/cytology co-testing has shown low cost-effectiveness and limited benefit; however, co-testing is still widely used in cervical screening. We conducted a cohort study to provide real-world data on follow-up of HPV/cytology co-te",
+    "paper_id": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005311",
+    "journal": "PLOS Medicine",
+    "score": 1.0,
+    "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005311"
+  },
+  {
+    "type": "roundup",
+    "title": "Allocative efficiency analysis for optimizing resources to end the HIV epidemic in Zimbabwe: A modelling study",
+    "text": "Allocative efficiency analysis for optimizing resources to end the HIV epidemic in Zimbabwe: A modelling study \u2014 PLOS Medicine. <p>by Kudakwashe Collin Takarinda, Yao-rui Yeo, Tsitsi Apollo, Chiedza Mupanguri, Anna Machiha, Thamsanqa Ncube, Jasmine Su, Mellesia Jeetoo, Cebisile Ngcamphalala, Dyanna Charles, Owen Mugurungi, Ronald Scott Braithwaite</p>\nBackground <p>Zimbabwe implements multiple programmatic interventions aime",
+    "paper_id": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005297",
+    "journal": "PLOS Medicine",
+    "score": 1.0,
+    "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005297"
+  },
+  {
+    "type": "roundup",
+    "title": "<i>CCR5</i> regulatory variants associated with HIV-1 infection status in sub-Saharan African populations: A genome-wide association study",
+    "text": "<i>CCR5</i> regulatory variants associated with HIV-1 infection status in sub-Saharan African populations: A genome-wide association study \u2014 PLOS Medicine. <p>by Isabel du Randt, Wenlong C. Chen, Irene Namara, Luicer A. Ingasia Olubayo, Alexander J. Mentzer, Mazvita Muchengeti, Chantal B. de Villiers, Rob Newton, Freddy Sitas, Debbie Bradshaw, Tim Waterboer, June Fabian, Segun Fatumo, Mich\u00e8le Ramsay, Christopher G. Mathew, Jean-Tristan Brandenburg</p>",
+    "paper_id": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005313",
+    "journal": "PLOS Medicine",
+    "score": 1.0,
+    "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005313"
+  },
+  {
+    "type": "roundup",
+    "title": "Synthesis of sodium silicate-activated high-volume fly ash cemented paste backfill: Mechanical strength, microstructure, and WOA-XGBoost prediction modeling",
+    "text": "Synthesis of sodium silicate-activated high-volume fly ash cemented paste backfill: Mechanical strength, microstructure, and WOA-XGBoost prediction modeling \u2014 PLOS ONE. <p>by Pengfei Ma, Xin Chen, Yanli Wang, Juncheng Wang, Yongqiang Hou, Xinyue Zhang</p>\n\nAimed to optimize the mechanical strength and flowability of cemented backfill for deep mining applications by developing a sustainable material system based on sodium silicate-activated high-volume fly ash (HVFA",
+    "paper_id": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364593",
+    "journal": "PLOS ONE",
+    "score": 1.0,
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364593"
+  },
+  {
+    "type": "roundup",
+    "title": "Analysis on deformation laws of pile-anchor supporting structures for high-dip layered rock foundation pits based on 3DEC",
+    "text": "Analysis on deformation laws of pile-anchor supporting structures for high-dip layered rock foundation pits based on 3DEC \u2014 PLOS ONE. <p>by Jin Xu, Changchun Li, Bei Zhang, Xiaogang Wu, Yansen Wang</p>\n\nQuantitative evaluation of support scheme effectiveness in controlling slope deformation remains challenging when the host rock mass of a foundation pit exhibits adequate inherent stability. To address this, three-dimensional discr",
+    "paper_id": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364560",
+    "journal": "PLOS ONE",
+    "score": 1.0,
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364560"
+  },
+  {
+    "type": "roundup",
+    "title": "A data-driven framework for rethinking global biodiversity hotspots",
+    "text": "A data-driven framework for rethinking global biodiversity hotspots \u2014 Science Advances. Science Advances, Volume 12, Issue 50, December 2026. <br />",
+    "paper_id": "https://www.science.org/doi/abs/10.1126/sciadv.aeg8389?af=R",
+    "journal": "Science Advances",
+    "score": 0.53,
+    "url": "https://www.science.org/doi/abs/10.1126/sciadv.aeg8389?af=R"
+  },
+  {
+    "type": "roundup",
+    "title": "Modern lake warming at rates unprecedented over the past 20,000 years",
+    "text": "Modern lake warming at rates unprecedented over the past 20,000 years \u2014 Science Advances. Science Advances, Volume 12, Issue 50, December 2026. <br />",
+    "paper_id": "https://www.science.org/doi/abs/10.1126/sciadv.aek4194?af=R",
+    "journal": "Science Advances",
+    "score": 0.53,
+    "url": "https://www.science.org/doi/abs/10.1126/sciadv.aek4194?af=R"
+  },
+  {
+    "type": "roundup",
+    "title": "Reproductive experience promotes permanent body growth independently of growth hormone",
+    "text": "Reproductive experience promotes permanent body growth independently of growth hormone \u2014 eLife. Pregnancy leads to many adaptations in the maternal body, some of which are reversible. However, reproductive experience can also result in permanent effects. Here, we investigated how pregnancy influences the somatotrophic system and the lasting effects of reproductive experience on the maternal or",
+    "paper_id": "https://elifesciences.org/articles/111456",
+    "journal": "eLife",
+    "score": 0.5,
+    "url": "https://elifesciences.org/articles/111456"
+  },
+  {
+    "type": "roundup",
+    "title": "Monkeys see like we do but with important qualitative differences",
+    "text": "Monkeys see like we do but with important qualitative differences \u2014 eLife. Monkeys are widely used as models for human vision. While their anatomy and physiology are similar to humans, it is unclear to what extent their perception matches with ours. Previous studies on monkeys have evaluated specific perceptual phenomena after extensive training that could have even altere",
+    "paper_id": "https://elifesciences.org/articles/110743",
+    "journal": "eLife",
+    "score": 0.5,
+    "url": "https://elifesciences.org/articles/110743"
+  },
+  {
+    "type": "roundup",
+    "title": "Inhibiting the interaction between the mitochondrial receptor Tom70 and SARS-CoV-2 Orf9b with small molecules",
+    "text": "Inhibiting the interaction between the mitochondrial receptor Tom70 and SARS-CoV-2 Orf9b with small molecules \u2014 eLife. The SARS-CoV-2 accessory protein Open Reading Frame 9b (Orf9b) is in a complex monomer\u2013dimer equilibrium that influences its interactions with the host mitochondrial receptor Translocase of Outer Membrane 70 (Tom70). This interaction is critical for viral suppression of a type-1 interferon response",
+    "paper_id": "https://elifesciences.org/articles/111841",
+    "journal": "eLife",
+    "score": 0.5,
+    "url": "https://elifesciences.org/articles/111841"
+  },
+  {
+    "type": "roundup",
+    "title": "Low-dose computed tomography in individuals who have never smoked and those who have smoked: A retrospective cohort study in the Republic of Korea",
+    "text": "Low-dose computed tomography in individuals who have never smoked and those who have smoked: A retrospective cohort study in the Republic of Korea \u2014 PLOS Medicine. <p>by Bo-Guen Kim, Yunjoo Im, Chohee Kim, So Yeon Kim, Jin-Young Lee, Danbee Kang, Byeong-Ho Jeong, Kyungjong Lee, Jihye Lim, You Jin Oh, Jonghoon Kim, Ho Yun Lee, Jung Hye Hwang, Sang-Won Um</p>\nBackground <p>Low-Dose Computed Tomography (LDCT) screening reduces lung cancer mortality in people with",
+    "paper_id": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005316",
+    "journal": "PLOS Medicine",
+    "score": 0.5,
+    "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005316"
+  },
+  {
+    "type": "outro",
+    "title": "Outro",
+    "text": "That's Science Radar for this week. Every one of these papers is a reminder that the most interesting science often lives at the edges \u2014 where fields collide, where assumptions break, and where the next big question is just starting to take shape. Until next week, keep questioning everything.\n",
+    "paper_id": null
+  }
+]

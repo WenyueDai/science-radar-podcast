@@ -1,0 +1,128 @@
+
+============================================================
+[INTRO] Intro
+============================================================
+Welcome to Science Radar, your weekly digest of the most surprising, frontier-pushing, and cross-disciplinary discoveries from across all of science. This week we've found papers that challenge long-held assumptions, open doors to entirely new research directions, and connect ideas across fields in ways nobody expected. Let's dive in.
+
+
+============================================================
+[SECTION_HEADER] This Week's Highlights
+============================================================
+And now, a quick tour through this week's other noteworthy papers.
+
+============================================================
+[ROUNDUP] Cold sensing beyond the mouse
+============================================================
+Cold sensing beyond the mouse — PLOS Biology. <p>by Bo Duan</p>
+
+Cold sensing in mammals has been defined largely from studies in mice. A new PLOS Biology study reveals an unusual cold-sensing system in naked mole-rats, highlighting unexpected diversity in how mammals detect environmental temperature.
+
+Cold sensing is vital for naked mole rats,
+
+============================================================
+[ROUNDUP] SIRT6 Serine 10 phosphorylation regulates the balance of DNA repair and LINE1 suppression to shape lifespan in mice
+============================================================
+SIRT6 Serine 10 phosphorylation regulates the balance of DNA repair and LINE1 suppression to shape lifespan in mice — PLOS Biology. <p>by Zhihui Zhang, Matthew Simon, Yuan Liang, Alexander Tyshkovskiy, Mila Kaplan, Denis Firsanov, Victoria Paige, Seyed Ali Biashad, Vadim N. Gladyshev, Andrei Seluanov, Vera Gorbunova</p>
+
+Sirtuin 6 (SIRT6) is an important regulator of DNA repair, metabolism, LINE1 silencing and longevity. The rel
+
+============================================================
+[ROUNDUP] Between public promise and private cost: Chronic illness and India’s missing middle
+============================================================
+Between public promise and private cost: Chronic illness and India’s missing middle — PLOS ONE. <p>by Neha Parikh</p>
+
+This study focuses on a policy blind spot in India’s journey towards Universal Health Coverage (UHC). Individuals in India’s ‘missing middle’, those ineligible for publicly funded insurance and lacking private coverage, face persistent challenges in accessing healthcare, parti
+
+============================================================
+[ROUNDUP] An itch receptor drives melanoma
+============================================================
+An itch receptor drives melanoma — eLife. Mas-related GPCR X4 (MRGPRX4) is a sensory neuron-restricted receptor for cholestatic itch. Here, we identify MRGPRX4 as an unexpected melanoma driver. MRGPRX4 is upregulated in melanoma and is confined to invasive, neural-crest-like, and pre-epithelial-mesenchymal transition (EMT) states associated
+
+============================================================
+[ROUNDUP] Metadata matters: Biodiversity data practices and perceptions of the Darwin Core standard
+============================================================
+Metadata matters: Biodiversity data practices and perceptions of the Darwin Core standard — PLOS ONE. <p>by Emily Braker, Talia S. Karim, Bradley Wade Bishop, Kristen Lewers</p>
+
+Physical collections of natural history specimens provide primary data for scientific discovery, advance knowledge, influence policy decisions, and serve as educational resources. Aggregating biocollections data involves se
+
+============================================================
+[ROUNDUP] White matter myelin shapes macroscale functional connectivity along the sensory–association axis
+============================================================
+White matter myelin shapes macroscale functional connectivity along the sensory–association axis — PLOS Biology. <p>by Mark C. Nelson, Wen Da Lu, Ilana R. Leppert, Golia Shafiei, Heather A. Hansen, Christopher D. Rowley, Bratislav Misic, Christine L. Tardif</p>
+
+White matter connectivity constrains large-scale brain communication, yet most network models overlook biologically meaningful differences between con
+
+============================================================
+[ROUNDUP] Safety prioritization shapes locomotor adaptation and performance
+============================================================
+Safety prioritization shapes locomotor adaptation and performance — PLOS Biology. <p>by Inseung Kang, Kanishka Mitra, Nidhi Seethapathi</p>
+
+Human locomotion requires balancing multiple biological objectives, such as metabolic energy efficiency, safety, and symmetry. While models based on energy minimization successfully predict how humans walk in familiar settings, they fail to
+
+============================================================
+[ROUNDUP] Follow-up of human papillomavirus/cytology co-testing in cervical screening and non-screening settings: A population-based cohort study in Sweden
+============================================================
+Follow-up of human papillomavirus/cytology co-testing in cervical screening and non-screening settings: A population-based cohort study in Sweden — PLOS Medicine. <p>by Qingyun Yao, Karin Sundström, Joakim Dillner</p>
+Background <p>HPV/cytology co-testing has shown low cost-effectiveness and limited benefit; however, co-testing is still widely used in cervical screening. We conducted a cohort study to provide real-world data on follow-up of HPV/cytology co-te
+
+============================================================
+[ROUNDUP] Allocative efficiency analysis for optimizing resources to end the HIV epidemic in Zimbabwe: A modelling study
+============================================================
+Allocative efficiency analysis for optimizing resources to end the HIV epidemic in Zimbabwe: A modelling study — PLOS Medicine. <p>by Kudakwashe Collin Takarinda, Yao-rui Yeo, Tsitsi Apollo, Chiedza Mupanguri, Anna Machiha, Thamsanqa Ncube, Jasmine Su, Mellesia Jeetoo, Cebisile Ngcamphalala, Dyanna Charles, Owen Mugurungi, Ronald Scott Braithwaite</p>
+Background <p>Zimbabwe implements multiple programmatic interventions aime
+
+============================================================
+[ROUNDUP] <i>CCR5</i> regulatory variants associated with HIV-1 infection status in sub-Saharan African populations: A genome-wide association study
+============================================================
+<i>CCR5</i> regulatory variants associated with HIV-1 infection status in sub-Saharan African populations: A genome-wide association study — PLOS Medicine. <p>by Isabel du Randt, Wenlong C. Chen, Irene Namara, Luicer A. Ingasia Olubayo, Alexander J. Mentzer, Mazvita Muchengeti, Chantal B. de Villiers, Rob Newton, Freddy Sitas, Debbie Bradshaw, Tim Waterboer, June Fabian, Segun Fatumo, Michèle Ramsay, Christopher G. Mathew, Jean-Tristan Brandenburg</p>
+
+============================================================
+[ROUNDUP] Synthesis of sodium silicate-activated high-volume fly ash cemented paste backfill: Mechanical strength, microstructure, and WOA-XGBoost prediction modeling
+============================================================
+Synthesis of sodium silicate-activated high-volume fly ash cemented paste backfill: Mechanical strength, microstructure, and WOA-XGBoost prediction modeling — PLOS ONE. <p>by Pengfei Ma, Xin Chen, Yanli Wang, Juncheng Wang, Yongqiang Hou, Xinyue Zhang</p>
+
+Aimed to optimize the mechanical strength and flowability of cemented backfill for deep mining applications by developing a sustainable material system based on sodium silicate-activated high-volume fly ash (HVFA
+
+============================================================
+[ROUNDUP] Analysis on deformation laws of pile-anchor supporting structures for high-dip layered rock foundation pits based on 3DEC
+============================================================
+Analysis on deformation laws of pile-anchor supporting structures for high-dip layered rock foundation pits based on 3DEC — PLOS ONE. <p>by Jin Xu, Changchun Li, Bei Zhang, Xiaogang Wu, Yansen Wang</p>
+
+Quantitative evaluation of support scheme effectiveness in controlling slope deformation remains challenging when the host rock mass of a foundation pit exhibits adequate inherent stability. To address this, three-dimensional discr
+
+============================================================
+[ROUNDUP] A data-driven framework for rethinking global biodiversity hotspots
+============================================================
+A data-driven framework for rethinking global biodiversity hotspots — Science Advances. Science Advances, Volume 12, Issue 50, December 2026. <br />
+
+============================================================
+[ROUNDUP] Modern lake warming at rates unprecedented over the past 20,000 years
+============================================================
+Modern lake warming at rates unprecedented over the past 20,000 years — Science Advances. Science Advances, Volume 12, Issue 50, December 2026. <br />
+
+============================================================
+[ROUNDUP] Reproductive experience promotes permanent body growth independently of growth hormone
+============================================================
+Reproductive experience promotes permanent body growth independently of growth hormone — eLife. Pregnancy leads to many adaptations in the maternal body, some of which are reversible. However, reproductive experience can also result in permanent effects. Here, we investigated how pregnancy influences the somatotrophic system and the lasting effects of reproductive experience on the maternal or
+
+============================================================
+[ROUNDUP] Monkeys see like we do but with important qualitative differences
+============================================================
+Monkeys see like we do but with important qualitative differences — eLife. Monkeys are widely used as models for human vision. While their anatomy and physiology are similar to humans, it is unclear to what extent their perception matches with ours. Previous studies on monkeys have evaluated specific perceptual phenomena after extensive training that could have even altere
+
+============================================================
+[ROUNDUP] Inhibiting the interaction between the mitochondrial receptor Tom70 and SARS-CoV-2 Orf9b with small molecules
+============================================================
+Inhibiting the interaction between the mitochondrial receptor Tom70 and SARS-CoV-2 Orf9b with small molecules — eLife. The SARS-CoV-2 accessory protein Open Reading Frame 9b (Orf9b) is in a complex monomer–dimer equilibrium that influences its interactions with the host mitochondrial receptor Translocase of Outer Membrane 70 (Tom70). This interaction is critical for viral suppression of a type-1 interferon response
+
+============================================================
+[ROUNDUP] Low-dose computed tomography in individuals who have never smoked and those who have smoked: A retrospective cohort study in the Republic of Korea
+============================================================
+Low-dose computed tomography in individuals who have never smoked and those who have smoked: A retrospective cohort study in the Republic of Korea — PLOS Medicine. <p>by Bo-Guen Kim, Yunjoo Im, Chohee Kim, So Yeon Kim, Jin-Young Lee, Danbee Kang, Byeong-Ho Jeong, Kyungjong Lee, Jihye Lim, You Jin Oh, Jonghoon Kim, Ho Yun Lee, Jung Hye Hwang, Sang-Won Um</p>
+Background <p>Low-Dose Computed Tomography (LDCT) screening reduces lung cancer mortality in people with
+
+============================================================
+[OUTRO] Outro
+============================================================
+That's Science Radar for this week. Every one of these papers is a reminder that the most interesting science often lives at the edges — where fields collide, where assumptions break, and where the next big question is just starting to take shape. Until next week, keep questioning everything.
+
