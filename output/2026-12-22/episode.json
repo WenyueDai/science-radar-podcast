@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-22",
+  "mp3": "output/2026-12-22/podcast_2026-12-22.mp3",
+  "paper_count": 21,
+  "segments": [
+    {
+      "index": 0,
+      "type": "intro",
+      "title": "Intro",
+      "journal": "",
+      "url": "",
+      "score": 0,
+      "timestamp_sec": 0.0
+    },
+    {
+      "index": 1,
+      "type": "section_header",
+      "title": "This Week's Highlights",
+      "journal": "",
+      "url": "",
+      "score": 0,
+      "timestamp_sec": 27.768
+    },
+    {
+      "index": 2,
+      "type": "roundup",
+      "title": "An atlas of connections in the mouse brain at a single-neuron resolution",
+      "journal": "Nature News",
+      "url": "https://www.nature.com/articles/d41586-026-03690-z",
+      "score": 1.644,
+      "timestamp_sec": 35.448
+    },
+    {
+      "index": 3,
+      "type": "roundup",
+      "title": "A multimodal spatio-temporal deep learning network integrating AIS time-series and trajectory imagery for marine vessel trajectory prediction",
+      "journal": "PLOS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364631",
+      "score": 1.5,
+      "timestamp_sec": 65.13600000000001
+    },
+    {
+      "index": 4,
+      "type": "roundup",
+      "title": "The super El Ni\u00f1o is spurring an \u2018unprecedented\u2019 surge of CO<sub>2</sub> in Earth\u2019s atmosphere",
+      "journal": "Nature News",
+      "url": "https://www.nature.com/articles/d41586-026-04094-9",
+      "score": 1.142,
+      "timestamp_sec": 106.82400000000001
+    },
+    {
+      "index": 5,
+      "type": "roundup",
+      "title": "A battery of image classification challenges reveals shared and distinct object categorization behavior across monkeys, humans, and deep networks",
+      "journal": "eLife",
+      "url": "https://elifesciences.org/articles/111725",
+      "score": 1.0,
+      "timestamp_sec": 139.632
+    },
+    {
+      "index": 6,
+      "type": "roundup",
+      "title": "Transcriptome-wide profiling reveals rare pseudouridylation of mammalian microRNAs",
+      "journal": "PLOS Biology",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004165",
+      "score": 1.0,
+      "timestamp_sec": 178.8
+    },
+    {
+      "index": 7,
+      "type": "roundup",
+      "title": "Auditory cortex activity and connectivity are spatially and spectrally organized in selective auditory attention",
+      "journal": "PLOS Biology",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004156",
+      "score": 1.0,
+      "timestamp_sec": 222.072
+    },
+    {
+      "index": 8,
+      "type": "roundup",
+      "title": "Directed evolution of the <i>Drosophila</i> microbiome improves intestinal health and extends life span",
+      "journal": "PLOS Biology",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004162",
+      "score": 1.0,
+      "timestamp_sec": 261.96
+    },
+    {
+      "index": 9,
+      "type": "roundup",
+      "title": "Gap genes contribute to hybrid inviability between <i>Drosophila melanogaster</i> and <i>D. santomea</i>",
+      "journal": "PLOS Biology",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004160",
+      "score": 1.0,
+      "timestamp_sec": 307.72799999999995
+    },
+    {
+      "index": 10,
+      "type": "roundup",
+      "title": "Waist circumference and waist-height ratio versus body mass index and the risks of 78 diseases and multimorbidity: A cohort study with replication",
+      "journal": "PLOS Medicine",
+      "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005322",
+      "score": 1.0,
+      "timestamp_sec": 353.3519999999999
+    },
+    {
+      "index": 11,
+      "type": "roundup",
+      "title": "Development and evaluation of AI-assisted point-of-care technologies in low- and middle-income countries: An adaptive health needs assessment framework",
+      "journal": "PLOS Medicine",
+      "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005310",
+      "score": 1.0,
+      "timestamp_sec": 402.2879999999999
+    },
+    {
+      "index": 12,
+      "type": "roundup",
+      "title": "Identifying efficient person-centered care strategies for men after HIV treatment disengagement in Malawi: The IDEaL randomized clinical trial",
+      "journal": "PLOS Medicine",
+      "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005308",
+      "score": 1.0,
+      "timestamp_sec": 448.3919999999999
+    },
+    {
+      "index": 13,
+      "type": "roundup",
+      "title": "Immune-cell abundance coupling and incremental prognostic information of a bulk-projected immune reactivation score in breast cancer",
+      "journal": "PLOS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364847",
+      "score": 1.0,
+      "timestamp_sec": 500.15999999999985
+    },
+    {
+      "index": 14,
+      "type": "roundup",
+      "title": "Assessing students\u2019 attitudes towards biology: A scoping review of quantitative measurement instruments",
+      "journal": "PLOS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364796",
+      "score": 1.0,
+      "timestamp_sec": 544.8959999999998
+    },
+    {
+      "index": 15,
+      "type": "roundup",
+      "title": "First report of the complete chloroplast genome sequence of <i>Berberis iliensis</i> Popov, an endangered endemic species of South-East of Kazakhstan",
+      "journal": "PLOS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364786",
+      "score": 1.0,
+      "timestamp_sec": 582.8399999999998
+    },
+    {
+      "index": 16,
+      "type": "roundup",
+      "title": "Evolution of \u2018moulting\u2019 invertebrates illuminated by priapulid worm genomes",
+      "journal": "Nature News",
+      "url": "https://www.nature.com/articles/d41586-026-03701-z",
+      "score": 0.758,
+      "timestamp_sec": 631.0079999999998
+    },
+    {
+      "index": 17,
+      "type": "roundup",
+      "title": "Unprecedented role of tropical South American fires in the record atmospheric CO2 growth in 2024",
+      "journal": "Science Advances",
+      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aei3621?af=R",
+      "score": 0.53,
+      "timestamp_sec": 662.6639999999998
+    },
+    {
+      "index": 18,
+      "type": "roundup",
+      "title": "Counterintuitive cation modulation for dilute CO2 electroreduction in acid: Lowering cation concentration promotes CO2 adsorption",
+      "journal": "Science Advances",
+      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aem0918?af=R",
+      "score": 0.53,
+      "timestamp_sec": 684.9359999999997
+    },
+    {
+      "index": 19,
+      "type": "roundup",
+      "title": "Neural representations supporting reuse of abstract structural knowledge in humans",
+      "journal": "eLife",
+      "url": "https://elifesciences.org/articles/107162",
+      "score": 0.5,
+      "timestamp_sec": 710.4239999999996
+    },
+    {
+      "index": 20,
+      "type": "roundup",
+      "title": "Environmental dynamics shape human learning",
+      "journal": "eLife",
+      "url": "https://elifesciences.org/articles/110137",
+      "score": 0.5,
+      "timestamp_sec": 742.4639999999996
+    },
+    {
+      "index": 21,
+      "type": "roundup",
+      "title": "The locomoting state selectively amplifies activity of sensitizing neurons in primary visual cortex",
+      "journal": "eLife",
+      "url": "https://elifesciences.org/articles/110088",
+      "score": 0.5,
+      "timestamp_sec": 776.4479999999996
+    },
+    {
+      "index": 22,
+      "type": "roundup",
+      "title": "The effects of physical activity calorie equivalent labelling on hot beverage vending machine transactions in consumers: A stepped-wedge cluster randomised trial",
+      "journal": "PLOS Medicine",
+      "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005314",
+      "score": 0.5,
+      "timestamp_sec": 812.3039999999996
+    },
+    {
+      "index": 23,
+      "type": "outro",
+      "title": "Outro",
+      "journal": "",
+      "url": "",
+      "score": 0,
+      "timestamp_sec": 858.3359999999997
+    }
+  ]
+}

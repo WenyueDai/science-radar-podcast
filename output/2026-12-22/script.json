@@ -1,0 +1,209 @@
+[
+  {
+    "type": "intro",
+    "title": "Intro",
+    "text": "Welcome to Science Radar, your weekly digest of the most surprising, frontier-pushing, and cross-disciplinary discoveries from across all of science. This week we've found papers that challenge long-held assumptions, open doors to entirely new research directions, and connect ideas across fields in ways nobody expected. Let's dive in.\n",
+    "paper_id": null
+  },
+  {
+    "type": "section_header",
+    "title": "This Week's Highlights",
+    "text": "And now, a quick tour through this week's other noteworthy papers.",
+    "paper_id": null
+  },
+  {
+    "type": "roundup",
+    "title": "An atlas of connections in the mouse brain at a single-neuron resolution",
+    "text": "An atlas of connections in the mouse brain at a single-neuron resolution \u2014 Nature News. <p>Nature, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03690-z\">doi:10.1038/d41586-026-03690-z</a></p>A set of papers report brain-wide maps of neuronal connectivity in unprecedented detail, uncovering previously unknown pathways and functions.",
+    "paper_id": "https://www.nature.com/articles/d41586-026-03690-z",
+    "journal": "Nature News",
+    "score": 1.644,
+    "url": "https://www.nature.com/articles/d41586-026-03690-z"
+  },
+  {
+    "type": "roundup",
+    "title": "A multimodal spatio-temporal deep learning network integrating AIS time-series and trajectory imagery for marine vessel trajectory prediction",
+    "text": "A multimodal spatio-temporal deep learning network integrating AIS time-series and trajectory imagery for marine vessel trajectory prediction \u2014 PLOS ONE. <p>by Shuaibin Song, Xiaojia Bao, Zhicong Han, Qi Zang, Tiecheng Zhang, Na Wang, Yue Deng</p>\n\nShip trajectory prediction is a fundamental technique for ensuring navigational safety, optimizing maritime traffic management, and improving route-planning efficiency. Accurate trajectory prediction can e",
+    "paper_id": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364631",
+    "journal": "PLOS ONE",
+    "score": 1.5,
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364631"
+  },
+  {
+    "type": "roundup",
+    "title": "The super El Ni\u00f1o is spurring an \u2018unprecedented\u2019 surge of CO<sub>2</sub> in Earth\u2019s atmosphere",
+    "text": "The super El Ni\u00f1o is spurring an \u2018unprecedented\u2019 surge of CO<sub>2</sub> in Earth\u2019s atmosphere \u2014 Nature News. <p>Nature, Published online: 18 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04094-9\">doi:10.1038/d41586-026-04094-9</a></p>Hot and dry conditions are weakening ecosystems\u2019 ability to take up the greenhouse gas \u2014 a pattern that could worsen as temperatures rise.",
+    "paper_id": "https://www.nature.com/articles/d41586-026-04094-9",
+    "journal": "Nature News",
+    "score": 1.142,
+    "url": "https://www.nature.com/articles/d41586-026-04094-9"
+  },
+  {
+    "type": "roundup",
+    "title": "A battery of image classification challenges reveals shared and distinct object categorization behavior across monkeys, humans, and deep networks",
+    "text": "A battery of image classification challenges reveals shared and distinct object categorization behavior across monkeys, humans, and deep networks \u2014 eLife. Humans categorize objects at multiple levels of abstraction\u2014animate versus inanimate, big versus small, and many other attributes. Despite its apparent challenge, the advent of deep neural networks (DNNs) has demonstrated that complex visual processing alone can support such classification without l",
+    "paper_id": "https://elifesciences.org/articles/111725",
+    "journal": "eLife",
+    "score": 1.0,
+    "url": "https://elifesciences.org/articles/111725"
+  },
+  {
+    "type": "roundup",
+    "title": "Transcriptome-wide profiling reveals rare pseudouridylation of mammalian microRNAs",
+    "text": "Transcriptome-wide profiling reveals rare pseudouridylation of mammalian microRNAs \u2014 PLOS Biology. <p>by Christian Fagre, Yixuan Chen, Wendy Gilbert</p>\n\nPseudouridine (\u03a8) is an important post-transcriptional modification of many noncoding RNAs that is under-characterized in small RNA populations (<30 nt) like tRNA fragments (tRFs) and microRNA (miRNA) due to historical limitations in pseudouridi",
+    "paper_id": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004165",
+    "journal": "PLOS Biology",
+    "score": 1.0,
+    "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004165"
+  },
+  {
+    "type": "roundup",
+    "title": "Auditory cortex activity and connectivity are spatially and spectrally organized in selective auditory attention",
+    "text": "Auditory cortex activity and connectivity are spatially and spectrally organized in selective auditory attention \u2014 PLOS Biology. <p>by Yuesheng Ma, Gavin Mischler, Catherine Schevon, Guy M. McKhann, Stephan Bickel, Ashesh D. Mehta, Nima Mesgarani</p>\n\nFollowing one speaker in a crowded room depends on selective auditory attention, an ability that is often impaired in hearing loss. Attention is known to modulate both slow cort",
+    "paper_id": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004156",
+    "journal": "PLOS Biology",
+    "score": 1.0,
+    "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004156"
+  },
+  {
+    "type": "roundup",
+    "title": "Directed evolution of the <i>Drosophila</i> microbiome improves intestinal health and extends life span",
+    "text": "Directed evolution of the <i>Drosophila</i> microbiome improves intestinal health and extends life span \u2014 PLOS Biology. <p>by Matt Ulgherait, Yiwei Sun, Yiming Huang, Pritika Pandey, Aaron Colley, Timothy Y. Chang, Carly Y. Lam, Julie C. Canman, Harris H. Wang, Mimi Shirasu-Hiza</p>\n\nThe gut microbiome and its bacterially derived metabolites are known to affect many aspects of the host organism\u2019s health, including me",
+    "paper_id": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004162",
+    "journal": "PLOS Biology",
+    "score": 1.0,
+    "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004162"
+  },
+  {
+    "type": "roundup",
+    "title": "Gap genes contribute to hybrid inviability between <i>Drosophila melanogaster</i> and <i>D. santomea</i>",
+    "text": "Gap genes contribute to hybrid inviability between <i>Drosophila melanogaster</i> and <i>D. santomea</i> \u2014 PLOS Biology. <p>by Daniel R. Matute</p>\n\nEvolved changes within species can lead to the loss of viability in hybrids. Hybrid inviability is also a convenient phenotype for identifying functionally divergent genes and pathways that differentiate closely related species. Here, I identify the <i>Drosophila melanoga",
+    "paper_id": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004160",
+    "journal": "PLOS Biology",
+    "score": 1.0,
+    "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004160"
+  },
+  {
+    "type": "roundup",
+    "title": "Waist circumference and waist-height ratio versus body mass index and the risks of 78 diseases and multimorbidity: A cohort study with replication",
+    "text": "Waist circumference and waist-height ratio versus body mass index and the risks of 78 diseases and multimorbidity: A cohort study with replication \u2014 PLOS Medicine. <p>by Frederick Ho, Jaana Pentti, Mika Kivim\u00e4ki, Naveed Sattar</p>\nBackground <p>Body mass index (BMI) has been linked to the risk for multiple long-term conditions (MLTCs). However, many consider waist circumference (WC) or waist-to-height ratio (WHtR) to be superior to BMI for obesity classificati",
+    "paper_id": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005322",
+    "journal": "PLOS Medicine",
+    "score": 1.0,
+    "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005322"
+  },
+  {
+    "type": "roundup",
+    "title": "Development and evaluation of AI-assisted point-of-care technologies in low- and middle-income countries: An adaptive health needs assessment framework",
+    "text": "Development and evaluation of AI-assisted point-of-care technologies in low- and middle-income countries: An adaptive health needs assessment framework \u2014 PLOS Medicine. <p>by Varun Mohan, Saurabh Mehta, Zaneta D\u2019souza, Hani Rukh-E-Qamar, Melisa Eraslan, David Erickson, Nitika Pant Pai</p>\nBackground <p>The Lancet Commission on Diagnostics reported that nearly half of the world\u2019s population (~47%) lacks access to quality diagnostic services. In low- and middle-incom",
+    "paper_id": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005310",
+    "journal": "PLOS Medicine",
+    "score": 1.0,
+    "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005310"
+  },
+  {
+    "type": "roundup",
+    "title": "Identifying efficient person-centered care strategies for men after HIV treatment disengagement in Malawi: The IDEaL randomized clinical trial",
+    "text": "Identifying efficient person-centered care strategies for men after HIV treatment disengagement in Malawi: The IDEaL randomized clinical trial \u2014 PLOS Medicine. <p>by Kathryn L. Dovel, Kelvin T. Balakasi, Isabella Robson, Khumbo Phiri, Bruce A. Larson, Samuel Phiri, Santhi Hariprasad, Stanley Ngoma, Khumbo Namachapa, Julie Hubbard, Chi-Hong Tseng, Morna Cornell, Thomas J. Coates, Augustine T. Choko</p>\nBackground <p>Men living with HIV (MLHIV) have persiste",
+    "paper_id": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005308",
+    "journal": "PLOS Medicine",
+    "score": 1.0,
+    "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005308"
+  },
+  {
+    "type": "roundup",
+    "title": "Immune-cell abundance coupling and incremental prognostic information of a bulk-projected immune reactivation score in breast cancer",
+    "text": "Immune-cell abundance coupling and incremental prognostic information of a bulk-projected immune reactivation score in breast cancer \u2014 PLOS ONE. <p>by Tao Wang, Ji Tang, Peng Qi</p>\nBackground <p>Bulk immune signatures may combine tissue composition with lineage-specific transcription. We evaluated the abundance coupling and incremental prognostic information of a biologically motivated, three-component immune score.</p> Methods <p>A fixed 3",
+    "paper_id": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364847",
+    "journal": "PLOS ONE",
+    "score": 1.0,
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364847"
+  },
+  {
+    "type": "roundup",
+    "title": "Assessing students\u2019 attitudes towards biology: A scoping review of quantitative measurement instruments",
+    "text": "Assessing students\u2019 attitudes towards biology: A scoping review of quantitative measurement instruments \u2014 PLOS ONE. <p>by No\u00e9 Manuel Garc\u00eda-P\u00e9rez, Gonzalo Pe\u00f1aloza</p>\n\nStudents\u2019 attitudes towards biology play a critical role in their academic achievement, interest in scientific careers, and overall scientific literacy. However, assessing these attitudes remains challenging due to conceptual ambiguities, psychome",
+    "paper_id": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364796",
+    "journal": "PLOS ONE",
+    "score": 1.0,
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364796"
+  },
+  {
+    "type": "roundup",
+    "title": "First report of the complete chloroplast genome sequence of <i>Berberis iliensis</i> Popov, an endangered endemic species of South-East of Kazakhstan",
+    "text": "First report of the complete chloroplast genome sequence of <i>Berberis iliensis</i> Popov, an endangered endemic species of South-East of Kazakhstan \u2014 PLOS ONE. <p>by Gulbanu Sadyrova, Alexandr Pozharskiy, Kuralai Orazbekova, Chinargul Aldassugurova, Shaganbek Kusaev, Nazym Kerimbek, Dilyara Gritsenko</p>\n\n<i>Berberis iliensis</i> Popov is a rare endemic shrub of southeastern Kazakhstan endangered by habitat degradation and declining populations. In this st",
+    "paper_id": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364786",
+    "journal": "PLOS ONE",
+    "score": 1.0,
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364786"
+  },
+  {
+    "type": "roundup",
+    "title": "Evolution of \u2018moulting\u2019 invertebrates illuminated by priapulid worm genomes",
+    "text": "Evolution of \u2018moulting\u2019 invertebrates illuminated by priapulid worm genomes \u2014 Nature News. <p>Nature, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03701-z\">doi:10.1038/d41586-026-03701-z</a></p>The bodies of priapulid worms have changed little from those of their 540-million-year-old fossilized relatives. Genomic analysis of two living priapulids",
+    "paper_id": "https://www.nature.com/articles/d41586-026-03701-z",
+    "journal": "Nature News",
+    "score": 0.758,
+    "url": "https://www.nature.com/articles/d41586-026-03701-z"
+  },
+  {
+    "type": "roundup",
+    "title": "Unprecedented role of tropical South American fires in the record atmospheric CO2 growth in 2024",
+    "text": "Unprecedented role of tropical South American fires in the record atmospheric CO2 growth in 2024 \u2014 Science Advances. Science Advances, Volume 12, Issue 51, December 2026. <br />",
+    "paper_id": "https://www.science.org/doi/abs/10.1126/sciadv.aei3621?af=R",
+    "journal": "Science Advances",
+    "score": 0.53,
+    "url": "https://www.science.org/doi/abs/10.1126/sciadv.aei3621?af=R"
+  },
+  {
+    "type": "roundup",
+    "title": "Counterintuitive cation modulation for dilute CO2 electroreduction in acid: Lowering cation concentration promotes CO2 adsorption",
+    "text": "Counterintuitive cation modulation for dilute CO2 electroreduction in acid: Lowering cation concentration promotes CO2 adsorption \u2014 Science Advances. Science Advances, Volume 12, Issue 51, December 2026. <br />",
+    "paper_id": "https://www.science.org/doi/abs/10.1126/sciadv.aem0918?af=R",
+    "journal": "Science Advances",
+    "score": 0.53,
+    "url": "https://www.science.org/doi/abs/10.1126/sciadv.aem0918?af=R"
+  },
+  {
+    "type": "roundup",
+    "title": "Neural representations supporting reuse of abstract structural knowledge in humans",
+    "text": "Neural representations supporting reuse of abstract structural knowledge in humans \u2014 eLife. A human ability to adapt to the dynamics of novel environments relies on abstracting and generalizing from past experiences. Previous research has focused on generalization from isolated sequential processes, but how humans adapt to the complex dynamics governing much of everyday experience remains",
+    "paper_id": "https://elifesciences.org/articles/107162",
+    "journal": "eLife",
+    "score": 0.5,
+    "url": "https://elifesciences.org/articles/107162"
+  },
+  {
+    "type": "roundup",
+    "title": "Environmental dynamics shape human learning",
+    "text": "Environmental dynamics shape human learning \u2014 eLife. Adaptive learning requires interpreting prediction errors in light of environmental dynamics. However, environments may differ not only in <i>when</i> changes occur, but also in <i>how</i> they occur: some nonstationary processes drift gradually, whereas others change abruptly. This raises the quest",
+    "paper_id": "https://elifesciences.org/articles/110137",
+    "journal": "eLife",
+    "score": 0.5,
+    "url": "https://elifesciences.org/articles/110137"
+  },
+  {
+    "type": "roundup",
+    "title": "The locomoting state selectively amplifies activity of sensitizing neurons in primary visual cortex",
+    "text": "The locomoting state selectively amplifies activity of sensitizing neurons in primary visual cortex \u2014 eLife. Sensory processing in the cortex reflects both adaptation to external stimuli and changes in internal state. To investigate how these processes interact in layer 2/3 of mouse V1, we combined calcium imaging, optogenetics, and circuit modeling. We find that locomotion preferentially increases the res",
+    "paper_id": "https://elifesciences.org/articles/110088",
+    "journal": "eLife",
+    "score": 0.5,
+    "url": "https://elifesciences.org/articles/110088"
+  },
+  {
+    "type": "roundup",
+    "title": "The effects of physical activity calorie equivalent labelling on hot beverage vending machine transactions in consumers: A stepped-wedge cluster randomised trial",
+    "text": "The effects of physical activity calorie equivalent labelling on hot beverage vending machine transactions in consumers: A stepped-wedge cluster randomised trial \u2014 PLOS Medicine. <p>by Amanda J. Daley, Henrietta Graham, Yixin Wang, Sara N. Bleich, Susan A. Jebb, Christina Roberto, James Martin, Karla Hemming</p>\nBackground <p>Interventions to reduce overconsumption of energy are a key strategy to decrease obesity rates. Nutrition labels in out-of-home settings may be one way",
+    "paper_id": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005314",
+    "journal": "PLOS Medicine",
+    "score": 0.5,
+    "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005314"
+  },
+  {
+    "type": "outro",
+    "title": "Outro",
+    "text": "That's Science Radar for this week. Every one of these papers is a reminder that the most interesting science often lives at the edges \u2014 where fields collide, where assumptions break, and where the next big question is just starting to take shape. Until next week, keep questioning everything.\n",
+    "paper_id": null
+  }
+]

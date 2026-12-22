@@ -4,8 +4,15 @@
   <title>Science Radar</title>
   <description>Weekly deep-dives into surprising, frontier, and cross-disciplinary science</description>
   <language>en</language>
-  <lastBuildDate>Tue, 15 Dec 2026 20:18:41 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 07:36:50 +0000</lastBuildDate>
   
+  <item>
+    <title>Science Radar — 2026-12-22</title>
+    <description>21 papers analyzed</description>
+    <pubDate>Tue, 22 Dec 2026 04:00:00 +0000</pubDate>
+    <guid isPermaLink="false">episode-2026-12-22</guid>
+    <enclosure url='https://github.com/WenyueDai/science-radar-podcast/releases/download/episode-2026-12-22/podcast_2026-12-22.mp3' type='audio/mpeg'/>
+  </item>
   <item>
     <title>Science Radar — 2026-12-15</title>
     <description>18 papers analyzed</description>
@@ -138,13 +145,6 @@
     <pubDate>Tue, 04 Aug 2026 04:00:00 +0000</pubDate>
     <guid isPermaLink="false">episode-2026-08-04</guid>
     <enclosure url='https://github.com/WenyueDai/science-radar-podcast/releases/download/episode-2026-08-04/podcast_2026-08-04.mp3' type='audio/mpeg'/>
-  </item>
-  <item>
-    <title>Science Radar — 2026-07-28</title>
-    <description>22 papers analyzed</description>
-    <pubDate>Tue, 28 Jul 2026 04:00:00 +0000</pubDate>
-    <guid isPermaLink="false">episode-2026-07-28</guid>
-    <enclosure url='https://github.com/WenyueDai/science-radar-podcast/releases/download/episode-2026-07-28/podcast_2026-07-28.mp3' type='audio/mpeg'/>
   </item>
 </channel>
 </rss>
